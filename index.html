@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP Programming Exam - Advanced Web Development</title>
+
+    <link rel="stylesheet" type="text/css" href="index.css" />     
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="logo">EA</div>
+                    <div class="header-title">
+                        <h1>EACOMM PHP Programming Exam</h1>
+                        <p>Entry Web Development Assessment</p>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Table of Contents -->
+            <div class="toc-container">
+                <div class="toc-header">
+                    <div class="toc-icon">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path>
+                        </svg>
+                    </div>
+                    <h3 class="toc-title">Table of Contents</h3>
+                </div>
+                <ul class="toc-list">
+                    <li class="toc-item toc-item-1" onclick="scrollToSection('section-1')">
+                        <div class="toc-number">1</div>
+                        <div class="toc-text">
+                            <h4>Fundamentals</h4>
+                            <p>PHP basics & arrays</p>
+                        </div>
+                        <span class="toc-status completed" id="status-1">Completed</span>
+                    </li>
+                    <li class="toc-item toc-item-2" onclick="scrollToSection('section-2')">
+                        <div class="toc-number">2</div>
+                        <div class="toc-text">
+                            <h4>Debugging & AI</h4>
+                            <p>Code debugging with AI</p>
+                        </div>
+                        <span class="toc-status completed" id="status-2">Completed</span>
+                    </li>
+                    <li class="toc-item toc-item-3" onclick="scrollToSection('section-3')">
+                        <div class="toc-number">3</div>
+                        <div class="toc-text">
+                            <h4>Mini Project</h4>
+                            <p>Contact form creation</p>
+                        </div>
+                        <span class="toc-status completed" id="status-3">Completed</span>
+                    </li>
+                    <li class="toc-item toc-item-4" onclick="scrollToSection('section-4')">
+                        <div class="toc-number">4</div>
+                        <div class="toc-text">
+                            <h4>SQL & Backend</h4>
+                            <p>Database interactions</p>
+                        </div>
+                        <span class="toc-status completed" id="status-4">Completed</span>
+                    </li>
+                    <li class="toc-item toc-item-5" onclick="scrollToSection('section-5')">
+                        <div class="toc-number">5</div>
+                        <div class="toc-text">
+                            <h4>AI Reflection</h4>
+                            <p>Responsible AI usage</p>
+                        </div>
+                        <span class="toc-status completed" id="status-5">Completed</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Instructions -->
+            <div class="section-card">
+                <div style="display: flex; align-items: flex-start; gap: 16px;">
+                    <div class="instructions-icon">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="color: var(--exam-primary);">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="instructions-content">
+                        <h2>Exam Instructions</h2>
+                        <ul class="instructions-list">
+                            <li>• This exam is open-resource: you may use AI tools (ChatGPT, GitHub Copilot, etc.) but you must document how you used them.</li>
+                            <li>• If AI was used for code generation, explain what prompt you gave, what changes you made, and why.</li>
+                            <li>• Plagiarism without understanding will result in failure.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 1: Fundamentals -->
+            <div class="section-card section-1" id="section-1">
+                <div class="section-header">
+                    <div class="section-info">
+                        <div class="section-number">1</div>
+                        <div class="section-title">
+                            <h2>Fundamentals</h2>
+                            <p>20% of total grade</p>
+                        </div>
+                    </div>
+                    <div class="section-actions">
+                        <button disabled class="btn btn-secondary">Hit it</button>
+                    </div>
+                </div>
+
+                <div>
+                    <!-- Question 1 -->
+                    <div class="question">
+                        <h3>Question 1: PHP Include Functions</h3>
+                        <p class="question-description">Explain the difference between include, require, and require_once in PHP. Ask AI to explain, then summarize the answer in your own words.</p>
+                        <div>
+                            <div class="form-group">
+                                <label class="form-label">Your Explanation (max 3 sentences):</label>
+                                <textarea class="form-textarea" disabled rows="9" placeholder=" 
+# include(), require(), require_once()
+
+include() inserts a file into script or php file, producing a warning if the file
+is missing allowing execution to continue. 
+require() also inserts a file into a php file, however it generates a fatal error if the file is missing / absent, terminating the script.
+require_once() behaves like require function but it ensures the file is loaded once, avoiding duplicate / repetitive tasks.                            
+                                "></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">AI Output Screenshot:</label>
+                                <div class="upload-area">
+                                    <div class="upload-icon">📁</div>
+                                    <img src="public/ask-ai-1.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="question">
+                        <h3>Question 2: PHP Arrays</h3>
+                        <p class="question-description">Write a PHP script that creates an array of 5 student names, sorts them alphabetically, and prints them in an HTML unordered list.</p>
+                        <div>
+                            <div class="form-group">
+                                <label class="form-label">PHP Code:</label>
+                                <textarea class="form-textarea" rows="36" placeholder='
+<php 
+
+$students = array(
+    "John Lambert",
+    "Muhammed Patel",
+    "Nicole John",
+    "Wesley Jomisek",
+    "Gravis Benjamin",
+    "Oliver Brown",
+    "Hannah Kitty"
+);
+
+sort($students)
+
+?>
+
+<style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    ul { background-color: #f5f5f5; padding: 20px; border-radius: 5px; }
+    li { margin: 5px 0; padding: 5px; background-color: white; border-radius: 3px; }
+</style>
+
+<body>
+
+    <ul>
+    // Print each student name in an unordered list.
+    foreach ($students as $student) {
+        echo "<li>" . student . "</li>";
+    }
+    </ul>
+
+</body>
+
+'></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">AI Assistance Used:</label>
+                                <img src="public/ask-ai-2.png" >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: Debugging & AI Collaboration -->
+            <div class="section-card section-2" id="section-2">
+                <div class="section-header">
+                    <div class="section-info">
+                        <div class="section-number">2</div>
+                        <div class="section-title">
+                            <h2>Debugging & AI Collaboration</h2>
+                            <p>20% of total grade</p>
+                        </div>
+                    </div>
+                    <div class="section-actions">
+                        <button class="btn btn-secondary">Save Progress</button>
+                        <button class="btn btn-primary">Mark Complete</button>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 3: Debug PHP Code</h3>
+                    <p class="question-description">Fix the following buggy PHP code and explain why the bug happens.</p>
+                    
+                    <div class="code-block">
+                        <pre><code>&lt;?php
+$price = "100";
+$vat = 0.12;
+$total = $price * $vat;
+echo "Total price with VAT: " . $total;
+?&gt;</code></pre>
+                    </div>
+
+                    <div>
+                        <div class="form-group">
+                            <label class="form-label">Task A: Fixed Code</label>
+                            <textarea class="form-textarea" rows="16" placeholder='
+// Fixing issue something like this, could be tricky if the codebase is larger and so much things are needed 
+to check, but in this code, we should analyze the function, variables on how they operate 
+before we touch the code. Modifying the code without analyzing could cause a damage to the business operations. 
+
+Anyway, in this pieces of code. it clearly shows that if its calculating for the a total with NUMBER. 
+Any declarations should be based on the same values. So, it just needs to modify the value of $price by removing "".
+
+<php 
+
+    $price = 100; // Before the value is "100", so by removing the double qoutation could fixed the issue now.
+    $vat = 0.12;
+    $total = $price + $vat;
+    echo "Total price with VAT: " . $total;
+
+?>                             
+                            '></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Task B: AI Explanation</label>
+                            <img src="public/ask-ai-3.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: Mini Project -->
+            <div class="section-card section-3" id="section-3">
+                <div class="section-header">
+                    <div class="section-info">
+                        <div class="section-number">3</div>
+                        <div class="section-title">
+                            <h2>Mini Project</h2>
+                            <p>30% of total grade</p>
+                        </div>
+                    </div>
+                    <div class="section-actions">
+                        <button class="btn btn-secondary">Save Progress</button>
+                        <button class="btn btn-primary">Mark Complete</button>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 4: PHP Contact Form</h3>
+                    <p class="question-description">Create a basic PHP contact form (name, email, message) with validation, file saving, and success message.</p>
+                    
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label class="form-label">HTML Form Code:</label>
+                            <textarea class="form-textarea" rows="36" placeholder='
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+</head>
+<body>
+   <div class="form-container">
+        <h1>Contact Us</h1>
+        
+        < ?php if (!empty($errors)): ?>
+            <div class="error">
+                <strong>Please fix the following errors:</strong>
+                <ul>
+                    < ?php foreach ($errors as $error): ?>
+                        <li>< ?php echo htmlspecialchars($error); ?></li>
+                    < ?php endforeach; ?>
+                </ul>
+            </div>
+        < ?php endif; ?>
+        
+        < ?php if (!empty($success_message)): ?>
+            <div class="success">
+                < ?php echo htmlspecialchars($success_message); ?>
+            </div>
+        < ?php endif; ?>
+        
+        <form method="POST" action="< ?php echo htmlspecialchars($_SERVER["PHP_SELF"]); ?>">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" value="< ?php echo htmlspecialchars($name); ?>" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" value="< ?php echo htmlspecialchars($email); ?>" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" placeholder="Please enter your message here..." required><?php echo htmlspecialchars($message); ?></textarea>
+            </div>
+            
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</body>
+</html>                            
+                            
+                            '></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">PHP Processing Code:</label>
+                            <textarea class="form-textarea" rows="36" placeholder='
+<php 
+
+    $name = $email = $message = "";
+    $errors = array();
+    $success_message = "";
+
+// Process form submission
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    // Validate name
+    if (empty($_POST["name"])) {
+        $errors[] = "Name is required";
+    } else {
+        $name = trim($_POST["name"]);
+        if (strlen($name) < 2) {
+            $errors[] = "Name must be at least 2 characters long";
+        }
+    }
+    
+    // Validate email
+    if (empty($_POST["email"])) {
+        $errors[] = "Email is required";
+    } else {
+        $email = trim($_POST["email"]);
+        if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+            $errors[] = "Invalid email format";
+        }
+    }
+    
+    // Validate message
+    if (empty($_POST["message"])) {
+        $errors[] = "Message is required";
+    } else {
+        $message = trim($_POST["message"]);
+        if (strlen($message) < 10) {
+            $errors[] = "Message must be at least 10 characters long";
+        }
+    }
+    
+    // If no errors, save to file
+    if (empty($errors)) {
+        $timestamp = date("Y-m-d H:i:s");
+        $submission_data = "=== Contact Form Submission ===\n";
+        $submission_data .= "Date: " . $timestamp . "\n";
+        $submission_data .= "Name: " . $name . "\n";
+        $submission_data .= "Email: " . $email . "\n";
+        $submission_data .= "Message: " . $message . "\n";
+        
+        // Save to file in append mode
+        $file_result = file_put_contents("contact_submissions.txt", $submission_data, FILE_APPEND | LOCK_EX);
+        
+        if ($file_result !== false) {
+            $success_message = "Thank you! Your message has been submitted successfully.";
+            // Clear form data after successful submission
+            $name = $email = $message = "";
+        } else {
+            $errors[] = "Sorry, there was an error saving your message. Please try again.";
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+?>
+'></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">AI Usage Documentation:</label>
+                        <img src="public/ask-ai-4.1.png" alt="">
+                        <textarea class="form-textarea" rows="10" placeholder="I used AI to generate the basic structure of the PHP Form. This gave me the boilerplate for input fields,
+validation logic, and file save.
+                        
+Apparently, since this is now the baseline. I added trim() around POST values preventing leading/trailing whitespace errors,
+changed the success/error handling. Updated the file format save to ensure readability. Finally, setting the required() in the HTML Template to ensure the client side validation before connecting to the PHP File."></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 4: SQL & Backend Logic -->
+            <div class="section-card section-4" id="section-4">
+                <div class="section-header">
+                    <div class="section-info">
+                        <div class="section-number">4</div>
+                        <div class="section-title">
+                            <h2>SQL & Backend Logic</h2>
+                            <p>20% of total grade</p>
+                        </div>
+                    </div>
+                 
+                </div>
+
+                <div class="question">
+                    <h3>Question 5: Database Interaction</h3>
+                    <p class="question-description">Write a PHP script to connect to MySQL, retrieve users created in the last 7 days, and display them in an HTML table.</p>
+                    
+                    <div>
+                        <div class="form-group">
+                            <label class="form-label">Database Schema:</label>
+                            <div class="code-block">
+                                <pre>users(id, name, email, created_at)</pre>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">PHP Code:</label>
+                            <textarea class="form-textarea" rows="85" placeholder=' 
+<php 
+
+
+$servername = "localhost";
+$username = "lambert";   
+$password = "admin";    
+$dbname = "eacomm"; 
+
+$connection = mysqli_connect($servername, $username, $password, $dbname);
+
+// Check connection
+if (!$connection) {
+    die("Connection failed: " . mysqli_connect_error());
+}
+
+// Set charset to UTF-8
+mysqli_set_charset($connection, "utf8mb4");
+
+$sql = "SELECT id, name, email, created_at 
+        FROM users 
+        WHERE created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+        ORDER BY created_at DESC";
+
+// Execute the query
+$result = mysqli_query($connection, $sql);
+
+// Check if query was successful
+if (!$result) {
+    die("Query failed: " . mysqli_error($connection));
+}
+
+// Get number of rows
+$num_rows = mysqli_num_rows($result);
+
+
+?>           
+
+<body>
+
+   <div class="container">
+        <h1>Users Registered in the Last 7 Days</h1>
+        
+        <div class="stats">
+            Found < ?php echo $num_rows; ?> user< ?php echo ($num_rows != 1) ? "s" : ""; ?> registered in the last 7 days
+        </div>
+        
+        < ?php if ($num_rows > 0): ?>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Registration Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    < ?php while ($row = mysqli_fetch_assoc($result)): ?>
+                        <tr>
+                            <td>< ?php echo htmlspecialchars($row["id"]); ?></td>
+                            <td>< ?php echo htmlspecialchars($row["name"]); ?></td>
+                            <td class="email">< ?php echo htmlspecialchars($row["email"]); ?></td>
+                            <td class="date">< ?php echo date("M j, Y g:i A", strtotime($row["created_at"])); ?></td>
+                        </tr>
+                    < ?php endwhile; ?>
+                </tbody>
+            </table>
+        < ?php else: ?>
+            <div class="no-results">
+                <p>No users have registered in the last 7 days.</p>
+                <p>Check back later or adjust the time period.</p>
+            </div>
+        < ?php endif; ?>
+        
+        <div class="footer">
+            <p>Data retrieved on: < ?php echo date("F j, Y \a\t g:i A"); ?></p>
+            <p>Query executed successfully using procedural MySQL functions</p>
+        </div>
+    </div>
+
+</body>
+
+                '
+                            
+                            ></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">SQL Query Explanation:</label>
+                            <textarea class="form-textarea" rows="20" placeholder='
+SELECT Clause: It query all rows with a date_col value from within the last 30 days.
+We are selecting the four columns we need: id, name, email, and created_at from the users table.                             
+          
+WHERE clause with DATE_SUB: The DATE_SUB(CURDATE(),INTERVAL 30 DAY) function subtracts a specified time interval from a date MySQL 8: How to select rows from the last 7 days, 30 days, etc. In our case:
+
+NOW() gets the current date and time
+INTERVAL 7 DAY specifies we want to subtract 7 days
+DATE_SUB(NOW(), INTERVAL 7 DAY) calculates the date that was exactly 7 days ago
+created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY) means "show me all users whose registration date is greater than or equal to 7 days ago"
+
+ 
+ORDER BY: We sort the results by created_at DESC to show the most recently registered users first.
+                            
+                            '></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 5: Responsible AI Use & Reflection -->
+            <div class="section-card section-5" id="section-5">
+                <div class="section-header">
+                    <div class="section-info">
+                        <div class="section-number">5</div>
+                        <div class="section-title">
+                            <h2>Responsible AI Use & Reflection</h2>
+                            <p>10% of total grade</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 6: Reflection Questions</h3>
+                    <div>
+                        <div class="form-group">
+                            <label class="form-label">Which tasks did you find AI most useful for?</label>
+                            <textarea class="form-textarea" rows="10" placeholder='
+The AI was really helpful in providing all the boilerplates form structure and handling repetitive parts like those $_POST checks and HTML Fields. 
+This let me focus more on organizing my codebase and making sure that the test cases will successfully delivered.
+and also, it helps me on generating the SQL Query instead of typing it. It kind of tricky since this is under exam pressure. it helps me remind and recall all the general ideas.
+                            '></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Which parts did AI give wrong or incomplete answers?</label>
+                            <textarea class="form-textarea" rows="8" placeholder="
+AI occasionally produced incomplete or partially right responses.  For example, in the VAT computation, it just computed the tax amount rather than the total including VAT.  The AI-generated code worked in the contact form, but it needs to be refined for more efficient message handling and input sanitization.  The solution for the database problem was functional, but it was less secure because it did not use prepared statements.  Overall, AI was quite useful in producing structure and syntax, but I wanted to tweak the logic and modify the code to make it more precise and professional.
+"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">How do you make sure you don't blindly trust AI in coding?</label>
+                            <textarea class="form-textarea" rows="8" placeholder="By considering AI's output as a beginning point rather than a definitive solution, I make sure not to place my blind faith in it when it comes to coding.  To identify flaws or edge situations, I always go over the code line by line, verify that the logic genuinely resolves the issue, and test it in a real-world setting.  Additionally, when something seems dubious or oversimplified, I double-check it against government records or trustworthy sources.  To put it briefly, AI speeds up processes, but I still need critical thinking, debugging, and verification to make sure everything is accurate."></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // Timer functionality
+        let timeLeft = 2.5 * 60 * 60; // 2.5 hours in seconds
+        const timer = document.getElementById('timer');
+        const progress = document.getElementById('progress');
+
+        function updateTimer() {
+            const hours = Math.floor(timeLeft / 3600);
+            const minutes = Math.floor((timeLeft % 3600) / 60);
+            const seconds = timeLeft % 60;
+            
+            timer.textContent = `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            
+            if (timeLeft > 0) {
+                timeLeft--;
+                // Update progress bar (assuming 2.5 hours total)
+                const progressPercent = ((2.5 * 60 * 60 - timeLeft) / (2.5 * 60 * 60)) * 100;
+                progress.style.width = progressPercent + '%';
+            }
+        }
+
+        setInterval(updateTimer, 1000);
+
+        // Section completion tracking
+        document.querySelectorAll('[id^="section-"]').forEach(section => {
+            const completeBtn = section.querySelector('.section-actions button:last-child');
+            completeBtn.addEventListener('click', function() {
+                section.style.opacity = '0.7';
+                this.textContent = 'Completed ✓';
+                this.disabled = true;
+                this.style.backgroundColor = 'var(--exam-success)';
+                this.style.cursor = 'not-allowed';
+                
+                // Update TOC status
+                const sectionNumber = section.id.split('-')[1];
+                const statusElement = document.getElementById(`status-${sectionNumber}`);
+                const tocItem = document.querySelector(`.toc-item-${sectionNumber}`);
+                
+                if (statusElement && tocItem) {
+                    statusElement.textContent = 'Completed';
+                    statusElement.className = 'toc-status completed';
+                    tocItem.classList.add('completed');
+                }
+            });
+        });
+
+        // Auto-save functionality
+        const textareas = document.querySelectorAll('textarea');
+        textareas.forEach(textarea => {
+            textarea.addEventListener('input', function() {
+                // Simulate auto-save
+                localStorage.setItem('exam_' + this.name, this.value);
+            });
+        });
+
+        // Table of Contents navigation functionality
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ 
+                    behavior: 'smooth', 
+                    block: 'start',
+                    inline: 'nearest'
+                });
+                
+                // Add visual feedback
+                section.style.transform = 'scale(1.02)';
+                section.style.transition = 'transform 0.3s ease';
+                setTimeout(() => {
+                    section.style.transform = 'scale(1)';
+                }, 300);
+            }
+        }
+    </script>
+</body>
+</html>
